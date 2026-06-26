@@ -177,3 +177,13 @@ Um sistema que cresce só quando há prova de que precisa crescer é, ele mesmo,
 ## Em uma frase
 
 > O Sistema Apollo existe para que cada projeto deixe a metodologia melhor do que a encontrou: filosofia que não muda, padrões que viram patrimônio, processo que protege, governança que dura.
+
+---
+
+## Licença
+
+Este projeto — o conteúdo original deste repositório (constituição, guia do dev, manifesto e catálogo de padrões) — está sob a licença **Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)**. Você pode compartilhar e adaptar o material, inclusive para fins comerciais, desde que dê o devido crédito. O texto completo está em [`LICENSE`](LICENSE).
+
+Copyright © 2026 Carlos Alberto Correa Filho.
+
+A licença cobre o conteúdo autoral deste repositório. Obras de terceiros citadas apenas como *origem* de padrões extraídos — em especial o firmware CrossInk e o Apollo Guidance Computer — permanecem de seus respectivos donos e não são licenciadas aqui.
